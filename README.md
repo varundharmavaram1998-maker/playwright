@@ -1,4 +1,6 @@
 OrangeHrm
+
+
 OrangeHRM System Users – Playwright Automation
 
 
@@ -102,10 +104,6 @@ Generate and view the HTML report:
 
 npx playwright show-report
 The report provides test execution status, passed and failed cases, execution time, and failure details.
-
-AUTHOR
-
-Varun Dharmavaram 
 
 
 
