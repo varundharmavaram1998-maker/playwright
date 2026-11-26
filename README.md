@@ -21,6 +21,7 @@ Node.js
 Playwright Test
 Chromium
 Git & GitHub
+
 📂 Project Structure
 
 OrangeHRM-Playwright/
@@ -33,6 +34,7 @@ OrangeHRM-Playwright/
 ├── package.json
 ├── package-lock.json
 └── README.md
+
 ✅ Test Scenarios
 
 System Users
@@ -56,12 +58,14 @@ Negative Testing
 Validate empty mandatory fields.
 Verify invalid form submissions.
 Validate error messages and input handling.
+
 ⚙️ Prerequisites
 
 Node.js
 npm
 Visual Studio Code
 Git
+
 🚀 Installation
 
 1. Clone the repository
@@ -76,6 +80,7 @@ npm install
 4. Install Playwright browsers
 
 npx playwright install
+
 ▶️ Run Tests
 
 Run all test cases:
@@ -90,12 +95,24 @@ npx playwright test tests/admin/systemusers.spec.js
 Run tests in debug mode:
 
 npx playwright test --debug
+
 📊 Test Reports
 
 Generate and view the HTML report:
 
 npx playwright show-report
 The report provides test execution status, passed and failed cases, execution time, and failure details.
+
+AUTHOR
+
+Varun Dharmavaram 
+
+
+
+
+📌 Disclaimer
+
+This project is created for learning and automation testing practice using the OrangeHRM demo application. It is not officially affiliated with OrangeHRM.
 
 
 
